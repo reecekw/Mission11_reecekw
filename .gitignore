@@ -1,0 +1,12 @@
+# Mac System Files
+.DS_Store
+
+# React / Node
+node_modules/
+dist/
+.env
+
+# C# / .NET
+bin/
+obj/
+appsettings.Development.json
