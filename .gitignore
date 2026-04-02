@@ -1,12 +1,32 @@
-# Mac System Files
-.DS_Store
+# --- FRONTEND (React/Vite) ---
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-# React / Node
 node_modules/
 dist/
-.env
+dist-ssr/
+*.local
 
-# C# / .NET
+# --- BACKEND (ASP.NET Core / C#) ---
 bin/
 obj/
 appsettings.Development.json
+*.user
+
+# --- OS & Editor Files ---
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.db-shm
+*.db-wal
