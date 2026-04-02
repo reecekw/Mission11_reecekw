@@ -28,9 +28,11 @@ export default function BookList({ onGoToCart }: { onGoToCart: () => void }) {
   const { addToCart, totalItems } = useCart();
 
   useEffect(() => {
+    // 1. Create the category parameter string if a category is selected
     const categoryParam = selectedCategory ? `&category=${selectedCategory}` : '';
     
-    fetch(`http://localhost:5106/api/books?pageNum=${pageNum}&pageSize=${pageSize}${categoryParam}`)
+    // 2. Inject pageNum, pageSize, and categoryParam into the fetch URL
+    fetch(`https://booksreece-eng5dxbabzgmacdz.eastus-01.azurewebsites.net/api/books?pageNum=${pageNum}&pageSize=${pageSize}${categoryParam}`)
       .then((response) => response.json())
       .then((data) => {
         setBooks(data.books);

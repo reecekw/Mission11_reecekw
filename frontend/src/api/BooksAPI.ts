@@ -1,6 +1,6 @@
 import type { Book } from '../types/Book';
 
-const API_URL = 'https://booksreece-eng5dxbabzgmacdz.eastus-01.azurewebsites.net/api/books';
+const API_URL = '/api/Books';
 
 // CREATE
 export const addBook = async (newBook: Book): Promise<Book> => {
